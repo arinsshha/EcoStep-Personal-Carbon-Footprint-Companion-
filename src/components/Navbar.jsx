@@ -1,12 +1,17 @@
 import React from "react";
+import "../styles/ui.css";
 
 export default function Navbar() {
   return (
-    <nav className="bg-white shadow px-6 py-4 flex justify-between items-center">
-      <h1 className="text-xl font-bold text-green-600">EcoStep Dashboard</h1>
-      <button className="bg-green-500 text-white px-4 py-2 rounded-lg shadow">
-        Log Activity
-      </button>
-    </nav>
+    <div className="navbar">
+      <div className="brand">
+        <span>🌿</span>
+        <span>EcoStep</span>
+      </div>
+      <div className="actions">
+        <button className="btn">Sync</button>
+        <button className="btn">Settings</button>
+      </div>
+    </div>
   );
 }
