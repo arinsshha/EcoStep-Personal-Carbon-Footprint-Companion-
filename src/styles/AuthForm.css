@@ -1,0 +1,168 @@
+/* --- 1. IMPORT THE FONT --- */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');
+
+/* --- 2. RESET STYLES --- */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* --- 3. APPLY STYLES --- */
+.auth-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  width: 100%;
+  
+  /* The "space" background from the design */
+  background: radial-gradient(ellipse at bottom, #1b2735 0%, #090a0f 100%);
+  
+  /* Use the correct font! */
+  font-family: 'Poppins', sans-serif;
+  color: #ffffff;
+}
+
+/* The main form container (frosted glass) */
+.auth-container {
+  width: 100%;
+  max-width: 400px;
+  padding: 2.5rem;
+  background: rgba(23, 23, 33, 0.6); /* Semi-transparent dark bg */
+  border-radius: 20px;
+  backdrop-filter: blur(10px); /* Frosted glass effect */
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+}
+
+.auth-container h2 {
+  text-align: center;
+  font-size: 1.75rem;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+}
+
+/* Social login buttons */
+.social-login {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.social-btn {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.75rem;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.05);
+  color: #ffffff;
+  font-family: 'Poppins', sans-serif; /* Use the font */
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.social-btn:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.social-btn svg {
+  font-size: 1.1rem;
+}
+
+/* "Or" separator */
+.separator {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  color: #888;
+  margin-bottom: 1.5rem;
+  gap: 0.75rem;
+}
+
+.separator .line {
+  flex: 1;
+  height: 1px;
+  background: #444;
+}
+
+/* Form inputs */
+.input-group {
+  margin-bottom: 1.25rem;
+}
+
+.input-group label {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.875rem;
+  color: #ccc;
+  margin-bottom: 0.5rem;
+}
+
+.forgot-link {
+  font-size: 0.8rem;
+  color: #ccc;
+  text-decoration: none;
+}
+.forgot-link:hover {
+  color: #fff;
+  text-decoration: underline;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  background: #0D0D15; /* Dark input bg */
+  border: 1px solid #333;
+  border-radius: 8px;
+  color: #ffffff;
+  font-family: 'Poppins', sans-serif; /* Use the font */
+  font-size: 0.9rem;
+}
+
+.input-group input::placeholder {
+  color: #666;
+}
+
+.password-wrapper {
+  position: relative;
+}
+
+.password-wrapper input {
+  padding-right: 2.5rem; /* Make space for eye icon */
+}
+
+.password-icon {
+  position: absolute;
+  top: 50%;
+  right: 1rem;
+  transform: translateY(-50%);
+  color: #666;
+  cursor: pointer;
+}
+
+/* Main auth button */
+.auth-button {
+  width: 100%;
+  padding: 0.85rem;
+  border: none;
+  border-radius: 8px;
+  background: #3772FF; /* Bright blue from design */
+  color: #ffffff;
+  font-size: 1rem;
+  font-family: 'Poppins', sans-serif; /* Use the font */
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 0.5rem;
+  transition: background-color 0.2s;
+}
+
+.auth-button:hover {
+  background: #2a5dcc;
+}

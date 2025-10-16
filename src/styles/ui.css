@@ -78,6 +78,8 @@ body{
 .content{
   flex:1; min-width:0; padding: var(--spacing);
 }
+/* Add this to the end of your file */
+
 
 /* ========== Cards & Grid ========== */
 .grid{display:grid; gap: var(--spacing)}
