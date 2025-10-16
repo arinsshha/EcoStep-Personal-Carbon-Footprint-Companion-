@@ -10,12 +10,16 @@ import Badges from "../components/Badges";
 import mockData from "../data/mockData";
 import "../styles/ui.css";
 
-export default function Dashboard(){
+// 1. Accept onLogout and user as props here
+export default function Dashboard({ onLogout, user }) {
   return (
     <div className="app">
-      <Navbar />
+      {/* 2. Pass those props down to the Navbar */}
+      <Navbar onLogout={onLogout} user={user} />
+      
       <div className="main">
-        <Sidebar />
+        {/* 3. Pass the onLogout prop to the Sidebar */}
+        <Sidebar onLogout={onLogout} /> 
         <div className="content">
           <div className="kpis">{/* KPI strip already styled inside component */}</div>
           <KPICards data={mockData.kpis} />
